@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 포트폴리오 샘플(가상 업체)이므로 검색에서 제외합니다. 실제 고객 사이트에서는 이 줄을 지웁니다. -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>OO수학교습소 | 샘플동 초등·중등 수학 소규모 교습소 (포트폴리오 샘플)</title>
+  <meta name="description" content="OO수학교습소는 샘플시 샘플구 샘플동에 있는 초등 4학년~중학교 3학년 수학 교습소입니다. 한 반 최대 6명, 개념 설명과 풀이 확인을 같은 수업 시간에 합니다. 수업 모습, 교습비, 상담 방법, 학부모 질문을 한 페이지에 정리했습니다. (포트폴리오용 가상 업체)">
+  <meta name="theme-color" content="#0e2230">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- 구조화 데이터 1: 교습소 정보. 화면의 주소·전화·시간·교습비를 고치면 여기도 같이 고칩니다. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["EducationalOrganization", "LocalBusiness"],
+    "name": "OO수학교습소",
+    "alternateName": "OO수학교습소 (포트폴리오 샘플, 가상 업체)",
+    "description": "샘플시 샘플구 샘플동에 있는 초등 4학년부터 중학교 3학년까지의 수학 교습소. 한 반 최대 6명으로 개념 설명과 풀이 확인을 같은 수업 시간에 한다. 이 업체는 포트폴리오용 가상 업체다.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "샘플로 12, 3층",
+      "addressLocality": "샘플구",
+      "addressRegion": "샘플시",
+      "addressCountry": "KR"
+    },
+    "areaServed": ["샘플동", "샘플구"],
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "14:00", "closes": "21:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "14:00" }
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "교습과정과 교습비 (예시 금액)",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Course", "name": "초등 수학 (초4~초6, 주 2회 90분)", "description": "교과 개념과 연산, 서술형 풀이", "provider": { "@type": "EducationalOrganization", "name": "OO수학교습소" } }, "price": "200000", "priceCurrency": "KRW", "description": "월 교습비, 교재비 별도(예시 금액)" },
+        { "@type": "Offer", "itemOffered": { "@type": "Course", "name": "중등 수학 (중1~중2, 주 3회 100분)", "description": "학기 교과 진도와 학교 시험 대비", "provider": { "@type": "EducationalOrganization", "name": "OO수학교습소" } }, "price": "280000", "priceCurrency": "KRW", "description": "월 교습비, 교재비 별도(예시 금액)" },
+        { "@type": "Offer", "itemOffered": { "@type": "Course", "name": "중3 수학 (주 3회 120분)", "description": "중학 과정 마무리와 고등 수학 첫 단원 예습", "provider": { "@type": "EducationalOrganization", "name": "OO수학교습소" } }, "price": "320000", "priceCurrency": "KRW", "description": "월 교습비, 교재비 별도(예시 금액)" }
+      ]
+    }
+  }
+  </script>
+  <!-- 구조화 데이터 2: 학부모 FAQ. 화면 FAQ와 같은 문구로 맞춥니다. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "몇 학년부터 다닐 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "초등학교 4학년부터 중학교 3학년까지 받습니다. 초등 3학년 이하나 고등학생 수업은 하지 않습니다." } },
+      { "@type": "Question", "name": "한 반에 몇 명이 함께 수업하나요?", "acceptedAnswer": { "@type": "Answer", "text": "한 반은 최대 6명입니다. 학년과 진도가 비슷한 학생끼리 반을 나누고, 자리가 없으면 대기 순서대로 연락드립니다." } },
+      { "@type": "Question", "name": "처음 다니기 전에 테스트를 보나요?", "acceptedAnswer": { "@type": "Answer", "text": "첫 상담 때 30분 정도 진단 문제를 풉니다. 합격·불합격을 가르는 시험이 아니라, 어느 단원부터 시작할지 정하기 위한 것입니다. 진단 비용은 받지 않습니다." } },
+      { "@type": "Question", "name": "교습비는 얼마이고, 교재비는 따로 내나요?", "acceptedAnswer": { "@type": "Answer", "text": "초등반 월 200,000원, 중1~중2반 월 280,000원, 중3반 월 320,000원(예시 금액)이며 교재비는 실제 교재 가격만큼 따로 받습니다. 모든 금액은 이 페이지의 교습비 표와 교습소 입구 게시표에 적힌 금액과 같습니다." } },
+      { "@type": "Question", "name": "결석하면 보강이 되나요?", "acceptedAnswer": { "@type": "Answer", "text": "미리 알려주신 결석은 같은 주 안에 다른 반 시간에 한 번 보강합니다. 보강 시간은 반 정원에 여유가 있을 때 잡습니다." } },
+      { "@type": "Question", "name": "선행 학습을 하나요?", "acceptedAnswer": { "@type": "Answer", "text": "현재 학년 교과를 먼저 다지고, 이해가 충분한 학생만 다음 학기 내용을 예습합니다. 중3반은 마지막 두 달 동안 고등 수학 첫 단원을 함께 봅니다." } },
+      { "@type": "Question", "name": "성적이 오르는 것을 약속하나요?", "acceptedAnswer": { "@type": "Answer", "text": "성적은 학생마다 출발점과 사정이 달라 약속드리지 않습니다. 대신 매달 단원별로 맞힌 문제와 틀린 문제를 정리해 학부모님께 문자로 알려드립니다." } },
+      { "@type": "Question", "name": "그만두면 교습비를 돌려받을 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. 학원법령의 교습비 반환 기준에 따라 돌려드립니다. 예를 들어 한 달 과정에서 전체 수업 시간의 3분의 1이 지나기 전에 그만두면 교습비의 3분의 2를, 2분의 1이 지나기 전이면 2분의 1을 돌려드립니다." } },
+      { "@type": "Question", "name": "차량 운행을 하나요?", "acceptedAnswer": { "@type": "Answer", "text": "차량은 운행하지 않습니다. 샘플초등학교와 샘플중학교에서 걸어서 올 수 있는 거리에 있습니다." } }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+
+  <!-- 샘플 안내 띠: 실제 고객 사이트에서는 이 div를 지웁니다 -->
+  <div class="sample-bar" role="note">포트폴리오 샘플(가상 업체)입니다. 주소·교습비·신고번호는 모두 예시값이고 전화번호는 넣지 않았으며, 사진은 무료 사진(예시)입니다. <a href="geo.html">이 샘플에 적용한 GEO 작업 보기</a></div>
+
+  <!-- ① 머리글: PC는 가운데 이름 + 양옆 메뉴, 휴대폰은 이름 + 네모 메뉴 버튼 -->
+  <header class="hd" id="top">
+    <div class="hd-in">
+      <nav class="gnb gnb-l" aria-label="주요 메뉴 1">
+        <a href="#classes">학년별 수업</a>
+        <a href="#classtime">수업 한 번</a>
+        <a href="#news">알림·관리</a>
+        <a href="#moments">수업 모습</a>
+      </nav>
+      <a class="logo" href="#main">OO<span>수학교습소</span></a>
+      <nav class="gnb gnb-r" aria-label="주요 메뉴 2">
+        <a href="#fee">교습비</a>
+        <a href="#consult">상담 신청</a>
+        <a href="#faq">학부모 질문</a>
+        <a href="#visit">오시는 길</a>
+      </nav>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="allmenu"><span></span><span></span><span></span><b class="sr">전체 메뉴 열기</b></button>
+    </div>
+    <!-- 전체 메뉴 (메뉴 버튼을 누르면 펼쳐짐) -->
+    <div class="allmenu" id="allmenu">
+      <div class="allmenu-in">
+        <div class="allmenu-col">
+          <p class="allmenu-k">수업</p>
+          <a href="#classes">학년별 수업 안내</a>
+          <a href="#classtime">수업 한 번 나누기</a>
+          <a href="#moments">수업 모습</a>
+          <a href="#record">성적 변화 기록</a>
+        </div>
+        <div class="allmenu-col">
+          <p class="allmenu-k">안내</p>
+          <a href="#news">알림·수업 뒤 관리</a>
+          <a href="#teacher">원장 소개</a>
+          <a href="#fee">교습비</a>
+        </div>
+        <div class="allmenu-col">
+          <p class="allmenu-k">상담</p>
+          <a href="#consult">상담 신청 안내</a>
+          <a href="#faq">학부모 질문</a>
+          <a href="#visit">오시는 길</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ② 첫 화면: 화면 가득 사진 + 가운데 제목 + 아래 한눈에 보기 3칸 -->
+    <section class="kv" aria-labelledby="kv-title">
+      <img class="kv-img" src="images/hero-classroom.jpg" alt="햇빛이 드는 빈 교실의 나무 책상 (무료 예시 사진)" width="1200" height="800" fetchpriority="high">
+      <div class="kv-text">
+        <p class="kv-kicker rv">샘플동 초등·중등 수학 교습소</p>
+        <h1 id="kv-title" class="rv">틀린 문제는<br><strong>왜 틀렸는지</strong>부터<br>같이 봅니다</h1>
+        <!-- AI가 그대로 인용하기 좋은 "업체명 + 지역 + 대상 + 방식" 소개문 -->
+        <p class="lede rv">OO수학교습소는 샘플시 샘플구 샘플동에 있는 수학 교습소입니다. 초등 4학년부터 중학교 3학년까지, 한 반 최대 6명이 함께 수업하며 개념 설명과 풀이 확인을 같은 시간에 합니다.</p>
+        <a class="btn btn-line rv" href="#consult">상담 신청 방법 보기</a>
+      </div>
+      <ul class="kv-facts" aria-label="한눈에 보기">
+        <li><span>대상</span>초4 ~ 중3</li>
+        <li><span>정원</span>반당 최대 6명</li>
+        <li><span>첫 상담</span>진단 30분 · 무료</li>
+      </ul>
+      <a class="kv-scroll" href="#classes" aria-label="아래 내용으로 이동"><span>Scroll</span></a>
+    </section>
+
+    <!-- ③ 학년별 수업 안내: 왼쪽 초록 판(학년 칸) + 오른쪽 사진·반 설명 -->
+    <section class="sec split-classes" id="classes" data-dot="학년별 수업">
+      <div class="cls-side">
+        <p class="en rv" aria-hidden="true"><em>Our</em> Classes</p>
+        <h2 class="rv">학년별 수업 안내</h2>
+        <p class="sec-lede rv">샘플동 초등 수학과 중등 수학을 학년별 세 반으로 나눠 운영합니다. 반은 학년과 진도가 비슷한 학생끼리 정합니다.</p>
+        <div class="tiles tablist" data-tabs="cls">
+          <button type="button" class="tile" data-tab="cls-el"><b>초등</b><span>초4 ~ 초6</span></button>
+          <button type="button" class="tile" data-tab="cls-m12"><b>중1·2</b><span>중1 ~ 중2</span></button>
+          <button type="button" class="tile" data-tab="cls-m3"><b>중3</b><span>중3</span></button>
+        </div>
+      </div>
+      <div class="cls-main">
+        <figure class="cls-photo">
+          <img src="images/moment-chalkboard.jpg" alt="칠판에 분필로 수식을 쓰는 손 (무료 예시 사진)" width="800" height="450" loading="lazy">
+          <figcaption>예시 사진(무료 사진) · 실제 수업 사진으로 교체</figcaption>
+        </figure>
+        <div class="cls-panels">
+          <article class="cls panel" id="cls-el" data-group="cls">
+            <p class="cls-k">초등</p>
+            <h3>초등 4~6학년반</h3>
+            <p>교과서 개념을 말로 설명해 보고, 연산과 서술형 문제를 풉니다. 문제를 읽고 식을 세우는 과정을 노트에 남기는 연습을 합니다.</p>
+            <dl>
+              <div><dt>수업</dt><dd>주 2회, 1회 90분</dd></div>
+              <div><dt>정원</dt><dd>최대 6명</dd></div>
+              <div><dt>교재</dt><dd>교과 연계 문제집 1권</dd></div>
+            </dl>
+          </article>
+          <article class="cls panel" id="cls-m12" data-group="cls">
+            <p class="cls-k">중1·2</p>
+            <h3>중학교 1~2학년반</h3>
+            <p>학기 교과 진도를 나가고, 학교 시험 4주 전부터는 다니는 학교의 시험 범위에 맞춰 복습합니다.</p>
+            <dl>
+              <div><dt>수업</dt><dd>주 3회, 1회 100분</dd></div>
+              <div><dt>정원</dt><dd>최대 6명</dd></div>
+              <div><dt>교재</dt><dd>개념서 1권, 유형 문제집 1권</dd></div>
+            </dl>
+          </article>
+          <article class="cls panel" id="cls-m3" data-group="cls">
+            <p class="cls-k">중3</p>
+            <h3>중학교 3학년반</h3>
+            <p>중학 과정을 마무리하고, 마지막 두 달은 고등 수학 첫 단원을 함께 봅니다. 중학 1~3학년 내용 중 비어 있는 단원을 따로 짚습니다.</p>
+            <dl>
+              <div><dt>수업</dt><dd>주 3회, 1회 120분</dd></div>
+              <div><dt>정원</dt><dd>최대 6명</dd></div>
+              <div><dt>교재</dt><dd>개념서 1권, 고등 예습 교재 1권</dd></div>
+            </dl>
+          </article>
+          <a class="more" href="#fee">반별 교습비 보기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ④ 수업 한 번 나누기: 왼쪽 사진 + 오른쪽 짙은 판(막대 + 숫자) -->
+    <section class="sec split-time" id="classtime" data-dot="수업 한 번">
+      <figure class="time-photo">
+        <img src="images/moment-solving.jpg" alt="연산 문제지 위의 연필 (무료 예시 사진)" width="800" height="1067" loading="lazy">
+        <figcaption>예시 사진(무료 사진)</figcaption>
+      </figure>
+      <div class="time-main">
+        <p class="en rv" aria-hidden="true"><em>Class</em> Time</p>
+        <h2 class="rv">수업 한 번은 이렇게 나눕니다</h2>
+        <p class="sec-lede rv">한 반 여섯 명 이하라서, 선생님이 모든 학생의 풀이 노트를 수업 시간 안에 봅니다. 아래는 초등반 90분 기준입니다.</p>
+        <ol class="meters rv">
+          <li>
+            <p class="m-name"><b>개념</b><span>칠판에서 개념 설명</span></p>
+            <span class="bar" aria-hidden="true"><i style="--v:22.2%"></i></span>
+            <p class="m-num"><b class="cnt" data-to="20">20</b>분</p>
+          </li>
+          <li>
+            <p class="m-name"><b>직접 풀기</b><span>직접 풀고, 바로 확인</span></p>
+            <span class="bar" aria-hidden="true"><i style="--v:44.4%"></i></span>
+            <p class="m-num"><b class="cnt" data-to="40">40</b>분</p>
+          </li>
+          <li>
+            <p class="m-name"><b>오답 확인</b><span>틀린 이유를 먼저 말하기</span></p>
+            <span class="bar" aria-hidden="true"><i style="--v:22.2%"></i></span>
+            <p class="m-num"><b class="cnt" data-to="20">20</b>분</p>
+          </li>
+          <li>
+            <p class="m-name"><b>숙제 안내</b></p>
+            <span class="bar" aria-hidden="true"><i style="--v:11.1%"></i></span>
+            <p class="m-num"><b class="cnt" data-to="10">10</b>분</p>
+          </li>
+        </ol>
+        <ul class="time-other rv">
+          <li><span>중1·2반</span>1회 100분</li>
+          <li><span>중3반</span>1회 120분</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ⑤ 알림·수업 뒤 관리·수업 시간: 짙은 판 + 탭 + 게시판 줄 -->
+    <section class="sec sec-navy" id="news" data-dot="알림·관리">
+      <div class="wrap">
+        <header class="sec-head center">
+          <p class="en rv" aria-hidden="true"><em>Notice</em> &amp; Care</p>
+          <h2 class="rv">알림과 수업 뒤 관리</h2>
+          <p class="sec-lede rv">수업 시간만큼 중요한 것이 숙제와 빈자리 채우기입니다. 세 가지를 꾸준히 합니다.</p>
+        </header>
+        <div class="tabs-row tablist" data-tabs="news">
+          <button type="button" data-tab="news-care">수업 뒤 관리</button>
+          <button type="button" data-tab="news-notice">알림</button>
+          <button type="button" data-tab="news-hours">수업 시간</button>
+        </div>
+        <div class="board-wrap">
+          <div class="board panel" id="news-care" data-group="news">
+            <h3 class="panel-h">수업이 끝난 뒤에도</h3>
+            <ul>
+              <li><span class="b-k">01</span><b>숙제 확인</b><p>다음 수업 시작 10분 동안 숙제를 확인하고, 막힌 문제는 그 자리에서 함께 풉니다.</p></li>
+              <li><span class="b-k">02</span><b>결석 보강</b><p>미리 알려주신 결석은 같은 주 안에 다른 반 시간에 한 번 보강합니다.</p></li>
+              <li><span class="b-k">03</span><b>매달 학습 기록 문자</b><p>단원별로 맞힌 문제와 틀린 문제를 정리해 한 달에 한 번 학부모님께 보내드립니다.</p></li>
+            </ul>
+          </div>
+          <!-- 공지 줄 (반 편성·특강 소식). 내용은 원장님이 정합니다 -->
+          <div class="board panel" id="news-notice" data-group="news">
+            <h3 class="panel-h">알림</h3>
+            <ul>
+              <li><span class="b-k">알림</span><b>새 학기 반 편성·방학 특강 같은 소식을 한 줄로 알리는 자리입니다.</b><p>[고객 확인 필요]</p></li>
+            </ul>
+          </div>
+          <div class="board panel" id="news-hours" data-group="news">
+            <h3 class="panel-h">수업 시간과 상담 가능 시간</h3>
+            <ul>
+              <li><span class="b-k">수업</span><b>평일 14:00~21:00, 토요일 10:00~14:00, 일요일·공휴일 휴무</b><p>수업 시간</p></li>
+              <li><span class="b-k">상담</span><b>평일 13:00~14:00, 21:00~21:30 / 토요일 14:00~15:00</b><p>상담 가능 시간</p></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑥ 수업 모습: 흐린 사진 바탕 + 흰 카드 가로 넘기기. 무료 예시 사진 → 실제 수업 사진으로 교체 -->
+    <section class="sec sec-photo" id="moments" data-dot="수업 모습">
+      <div class="photo-bg" aria-hidden="true"></div>
+      <div class="wrap">
+        <header class="sec-head center">
+          <p class="en rv" aria-hidden="true"><em>Class</em> Moments</p>
+          <h2 class="rv">수업 모습</h2>
+          <p class="sec-lede rv">한 반 여섯 명 이하라서, 선생님이 모든 학생의 풀이 노트를 수업 시간 안에 봅니다.</p>
+        </header>
+        <div class="rail-wrap">
+          <button class="rail-btn prev" type="button" aria-label="이전 카드" data-rail="moments-rail" data-dir="-1"></button>
+          <ul class="rail" id="moments-rail">
+            <li class="moment">
+              <figure><img src="images/moment-chalkboard.jpg" alt="칠판에 분필로 수식을 쓰는 손 (무료 예시 사진)" width="800" height="450" loading="lazy"><figcaption>예시 사진(무료 사진) · 실제 수업 사진으로 교체</figcaption></figure>
+              <div class="moment-t">
+                <p class="moment-step">01 · 개념 20분</p>
+                <h3>칠판에서 개념 설명</h3>
+                <p>오늘 배울 개념을 설명하고, 학생이 자기 말로 한 번 다시 설명해 봅니다.</p>
+              </div>
+            </li>
+            <li class="moment">
+              <figure><img src="images/moment-solving.jpg" alt="연산 문제지 위의 연필 (무료 예시 사진)" width="800" height="1067" loading="lazy"><figcaption>예시 사진(무료 사진) · 실제 수업 사진으로 교체</figcaption></figure>
+              <div class="moment-t">
+                <p class="moment-step">02 · 풀기 40분</p>
+                <h3>직접 풀고, 바로 확인</h3>
+                <p>학생이 문제를 푸는 동안 선생님이 자리를 돌며 풀이 노트를 확인합니다.</p>
+              </div>
+            </li>
+            <li class="moment">
+              <figure><img src="images/moment-review.jpg" alt="문제지 위에 놓인 빨간 연필 (무료 예시 사진)" width="800" height="1067" loading="lazy"><figcaption>예시 사진(무료 사진) · 실제 수업 사진으로 교체</figcaption></figure>
+              <div class="moment-t">
+                <p class="moment-step">03 · 오답 20분</p>
+                <h3>틀린 이유를 먼저 말하기</h3>
+                <p>틀린 문제는 학생이 먼저 왜 틀렸는지 말해 보고, 같은 유형을 한 문제 더 풉니다.</p>
+              </div>
+            </li>
+            <li class="moment">
+              <figure><img src="images/moment-consult.jpg" alt="종이와 펜이 놓인 책상 (무료 예시 사진)" width="800" height="450" loading="lazy"><figcaption>예시 사진(무료 사진) · 실제 수업 사진으로 교체</figcaption></figure>
+              <div class="moment-t">
+                <p class="moment-step">처음 오시면</p>
+                <h3>상담과 30분 진단</h3>
+                <p>진단 문제를 풀고, 어느 단원부터 시작할지 학부모님과 함께 정합니다.</p>
+              </div>
+            </li>
+          </ul>
+          <button class="rail-btn next" type="button" aria-label="다음 카드" data-rail="moments-rail" data-dir="1"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑦ 성적 변화 기록 (비포·애프터 자리). 숫자는 지어내지 않고 빈칸으로 둡니다 -->
+    <section class="sec sec-navy" id="record" data-dot="성적 기록">
+      <div class="wrap">
+        <header class="sec-head center">
+          <p class="en rv" aria-hidden="true"><em>Before</em> &amp; After</p>
+          <h2 class="rv">성적 변화 기록</h2>
+          <p class="sec-lede rv">실제 학생과 보호자의 동의를 받은 기록만, 학생 이름과 학교를 빼고 싣습니다. 성적은 학생마다 다르며, 이 기록이 같은 결과를 약속하지는 않습니다. 점수 변화에는 학교 공부 등 여러 요인이 함께 작용합니다.</p>
+        </header>
+        <div class="filter tabs-row" role="group" aria-label="학년별로 보기">
+          <button type="button" aria-pressed="true" data-filter="all">전체</button>
+          <button type="button" aria-pressed="false" data-filter="el">초등</button>
+          <button type="button" aria-pressed="false" data-filter="m12">중1·2</button>
+          <button type="button" aria-pressed="false" data-filter="m3">중3</button>
+        </div>
+        <div class="ba-list">
+          <article class="ba" data-grade="el">
+            <div class="ba-pair">
+              <div class="ba-side"><span class="ba-label">Before</span><b>OO점</b><small>단원평가 [채우는 자리]</small></div>
+              <div class="ba-side"><span class="ba-label">After</span><b>OO점</b><small>단원평가 [채우는 자리]</small></div>
+            </div>
+            <p class="ba-meta">초등 O학년 · 다닌 기간 O개월 · 단원 [채우는 자리]</p>
+            <p class="ba-slot">실제 학생·보호자 동의 후 채우는 자리</p>
+          </article>
+          <article class="ba" data-grade="m12">
+            <div class="ba-pair">
+              <div class="ba-side"><span class="ba-label">Before</span><b>OO점</b><small>학교 시험 [채우는 자리]</small></div>
+              <div class="ba-side"><span class="ba-label">After</span><b>OO점</b><small>학교 시험 [채우는 자리]</small></div>
+            </div>
+            <p class="ba-meta">중학교 O학년 · 다닌 기간 O개월 · 단원 [채우는 자리]</p>
+            <p class="ba-slot">실제 학생·보호자 동의 후 채우는 자리</p>
+          </article>
+          <article class="ba" data-grade="m3">
+            <div class="ba-pair">
+              <div class="ba-side"><span class="ba-label">Before</span><b>OO점</b><small>학교 시험 [채우는 자리]</small></div>
+              <div class="ba-side"><span class="ba-label">After</span><b>OO점</b><small>학교 시험 [채우는 자리]</small></div>
+            </div>
+            <p class="ba-meta">중학교 3학년 · 다닌 기간 O개월 · 단원 [채우는 자리]</p>
+            <p class="ba-slot">실제 학생·보호자 동의 후 채우는 자리</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑧ 원장 소개 (지어내지 않고 자리만): 왼쪽 사진 자리 + 겹쳐 놓인 초록 판 -->
+    <section class="sec sec-teacher" id="teacher" data-dot="원장 소개">
+      <p class="outline" aria-hidden="true">Step by step</p>
+      <div class="wrap teacher">
+        <figure class="teacher-pic" aria-label="사진 자리"><figcaption>사진 자리 · 원장님 사진 또는 교습소 내부 사진으로 교체</figcaption></figure>
+        <div class="teacher-card rv">
+          <p class="en" aria-hidden="true">Teacher</p>
+          <h2>원장 소개</h2>
+          <p class="placeholder">실제 고객 정보로 채우는 영역입니다. 원장님의 이름, 수업 경력, 지도 방식에 대한 한마디가 들어갑니다. 경력과 자격은 원장님이 확인해 주신 내용만 씁니다. [고객 확인 필요]</p>
+          <a class="btn btn-white" href="#consult">상담 신청 안내</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑨ 교습비 표 (이미지가 아닌 텍스트 표) -->
+    <section class="sec sec-soft" id="fee" data-dot="교습비">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="en rv" aria-hidden="true"><em>Tuition</em></p>
+          <h2 class="rv">교습비</h2>
+          <p class="sec-lede rv">교습소 입구 게시표와 같은 내용을 글자로 옮겼습니다. 아래 금액은 포트폴리오용 <strong>예시 금액</strong>입니다.</p>
+        </header>
+        <div class="table-wrap">
+          <table class="fee">
+            <caption>OO수학교습소 교습비등 게시표 (예시) · 교습과목: 수학</caption>
+            <thead>
+              <tr>
+                <th scope="col">수강반</th>
+                <th scope="col">수강대상</th>
+                <th scope="col">교습시간</th>
+                <th scope="col">교습기간</th>
+                <th scope="col">교습비</th>
+                <th scope="col">기타경비</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" data-label="수강반">초등반</th>
+                <td data-label="수강대상">초4 ~ 초6</td>
+                <td data-label="교습시간"><span>주 2회 × 90분<br><small>월 약 8회, 720분</small></span></td>
+                <td data-label="교습기간">1개월</td>
+                <td data-label="교습비" class="num">200,000원</td>
+                <td data-label="기타경비">교재비 실비</td>
+              </tr>
+              <tr>
+                <th scope="row" data-label="수강반">중1·2반</th>
+                <td data-label="수강대상">중1 ~ 중2</td>
+                <td data-label="교습시간"><span>주 3회 × 100분<br><small>월 약 12회, 1,200분</small></span></td>
+                <td data-label="교습기간">1개월</td>
+                <td data-label="교습비" class="num">280,000원</td>
+                <td data-label="기타경비">교재비 실비</td>
+              </tr>
+              <tr>
+                <th scope="row" data-label="수강반">중3반</th>
+                <td data-label="수강대상">중3</td>
+                <td data-label="교습시간"><span>주 3회 × 120분<br><small>월 약 12회, 1,440분</small></span></td>
+                <td data-label="교습기간">1개월</td>
+                <td data-label="교습비" class="num">320,000원</td>
+                <td data-label="기타경비">교재비 실비</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="fee-notes">
+          <li>교재비는 실제 교재 가격만큼만 받고, 영수증을 함께 드립니다. 그 밖의 경비(모의고사비, 차량비 등)는 받지 않습니다.</li>
+          <li>표에 적힌 금액보다 더 받지 않습니다. 교습비가 바뀌면 이 표와 입구 게시표를 먼저 고칩니다.</li>
+          <li>교습소 신고번호: 샘플교육지원청 제0000-00호 (예시)</li>
+        </ul>
+        <details class="refund">
+          <summary>교습비 반환 기준 (그만둘 때)</summary>
+          <p>학원법령의 교습비 반환 기준에 따라 돌려드립니다. 교습기간이 1개월 이내인 경우의 기준은 아래와 같습니다.</p>
+          <table class="refund-table">
+            <thead><tr><th scope="col">그만둔 시점</th><th scope="col">돌려드리는 금액</th></tr></thead>
+            <tbody>
+              <tr><td>수업 시작 전</td><td>낸 교습비 전액</td></tr>
+              <tr><td>전체 수업 시간의 1/3이 지나기 전</td><td>교습비의 2/3</td></tr>
+              <tr><td>전체 수업 시간의 1/2이 지나기 전</td><td>교습비의 1/2</td></tr>
+              <tr><td>전체 수업 시간의 1/2이 지난 뒤</td><td>돌려드리지 않음</td></tr>
+            </tbody>
+          </table>
+          <p class="small">교습소 폐지 등으로 수업을 할 수 없게 된 경우, 남은 기간을 날짜로 나눠 계산해 돌려드립니다.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ⑩ 상담 신청 안내 -->
+    <section class="sec" id="consult" data-dot="상담 신청">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="en rv" aria-hidden="true"><em>Consult</em></p>
+          <h2 class="rv">상담 신청 안내</h2>
+          <p class="sec-lede rv">상담은 학생과 학부모님이 함께 오시는 것을 권합니다. 진단 문제 풀이를 포함해 1시간 정도 걸리고, 비용은 없습니다.</p>
+        </header>
+        <ol class="steps">
+          <li class="rv"><span class="step-no">1단계</span><h3>전화나 문자로 상담 예약</h3><p>학생 학년과 가능한 요일을 알려주세요. 수업 중에는 문자로 먼저 답을 드립니다.</p></li>
+          <li class="rv"><span class="step-no">2단계</span><h3>방문 상담과 진단 30분</h3><p>지금 배우는 단원 앞뒤 문제를 풀어 보고, 어디서부터 시작할지 함께 정합니다.</p></li>
+          <li class="rv"><span class="step-no">3단계</span><h3>반 배정과 첫 수업</h3><p>자리가 있는 반을 안내드립니다. 첫 주 수업 뒤 학생이 맞는지 다시 이야기 나눕니다.</p></li>
+          <li class="rv"><span class="step-no">4단계</span><h3>매달 학습 기록 문자</h3><p>단원별로 맞힌 문제와 틀린 문제를 정리해 한 달에 한 번 보내드립니다.</p></li>
+        </ol>
+        <div class="consult-box">
+          <div>
+            <p class="consult-k">상담 전화</p>
+            <p class="consult-tel">전화번호 자리 <small>실제 사이트에 표시</small></p>
+          </div>
+          <div>
+            <p class="consult-k">상담 가능 시간</p>
+            <p>평일 13:00~14:00, 21:00~21:30<br>토요일 14:00~15:00</p>
+          </div>
+          <p class="placeholder">온라인 상담 신청서 자리: 실제 사이트에서는 네이버 예약·카카오톡 채널·신청서 중 원장님이 쓰시는 것으로 연결합니다. 이름·연락처를 받는 신청서라면 개인정보 수집·이용 동의 문구를 함께 넣습니다. [고객 확인 필요]</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑪ 학부모 FAQ (JSON-LD FAQ와 같은 문구) -->
+    <section class="sec sec-soft" id="faq" data-dot="학부모 질문">
+      <div class="wrap narrow">
+        <header class="sec-head center">
+          <p class="en rv" aria-hidden="true"><em>Parents</em> Q&amp;A</p>
+          <h2 class="rv">학부모님이 자주 묻는 질문</h2>
+        </header>
+        <div class="faq">
+          <details><summary>몇 학년부터 다닐 수 있나요?</summary><p>초등학교 4학년부터 중학교 3학년까지 받습니다. 초등 3학년 이하나 고등학생 수업은 하지 않습니다.</p></details>
+          <details><summary>한 반에 몇 명이 함께 수업하나요?</summary><p>한 반은 최대 6명입니다. 학년과 진도가 비슷한 학생끼리 반을 나누고, 자리가 없으면 대기 순서대로 연락드립니다.</p></details>
+          <details><summary>처음 다니기 전에 테스트를 보나요?</summary><p>첫 상담 때 30분 정도 진단 문제를 풉니다. 합격·불합격을 가르는 시험이 아니라, 어느 단원부터 시작할지 정하기 위한 것입니다. 진단 비용은 받지 않습니다.</p></details>
+          <details><summary>교습비는 얼마이고, 교재비는 따로 내나요?</summary><p>초등반 월 200,000원, 중1~중2반 월 280,000원, 중3반 월 320,000원(예시 금액)이며 교재비는 실제 교재 가격만큼 따로 받습니다. 모든 금액은 이 페이지의 교습비 표와 교습소 입구 게시표에 적힌 금액과 같습니다.</p></details>
+          <details><summary>결석하면 보강이 되나요?</summary><p>미리 알려주신 결석은 같은 주 안에 다른 반 시간에 한 번 보강합니다. 보강 시간은 반 정원에 여유가 있을 때 잡습니다.</p></details>
+          <details><summary>선행 학습을 하나요?</summary><p>현재 학년 교과를 먼저 다지고, 이해가 충분한 학생만 다음 학기 내용을 예습합니다. 중3반은 마지막 두 달 동안 고등 수학 첫 단원을 함께 봅니다.</p></details>
+          <details><summary>성적이 오르는 것을 약속하나요?</summary><p>성적은 학생마다 출발점과 사정이 달라 약속드리지 않습니다. 대신 매달 단원별로 맞힌 문제와 틀린 문제를 정리해 학부모님께 문자로 알려드립니다.</p></details>
+          <details><summary>그만두면 교습비를 돌려받을 수 있나요?</summary><p>네. 학원법령의 교습비 반환 기준에 따라 돌려드립니다. 예를 들어 한 달 과정에서 전체 수업 시간의 3분의 1이 지나기 전에 그만두면 교습비의 3분의 2를, 2분의 1이 지나기 전이면 2분의 1을 돌려드립니다.</p></details>
+          <details><summary>차량 운행을 하나요?</summary><p>차량은 운행하지 않습니다. 샘플초등학교와 샘플중학교에서 걸어서 올 수 있는 거리에 있습니다.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑫ 오시는 길 -->
+    <section class="sec sec-navy" id="visit" data-dot="오시는 길">
+      <div class="wrap visit">
+        <div>
+          <p class="en rv" aria-hidden="true"><em>Visit</em></p>
+          <h2 class="rv">오시는 길</h2>
+          <p class="sec-lede rv">샘플초등학교 정문에서 걸어서 5분, 샘플중학교 후문에서 걸어서 7분 거리입니다. (예시 위치)</p>
+          <dl class="info">
+            <div><dt>주소</dt><dd>샘플시 샘플구 샘플로 12, 3층 <small>예시 주소</small></dd></div>
+            <div><dt>전화</dt><dd>전화번호 자리 <small>실제 사이트에 표시</small></dd></div>
+            <div><dt>수업 시간</dt><dd>평일 14:00~21:00, 토요일 10:00~14:00, 일요일·공휴일 휴무</dd></div>
+            <div><dt>주차</dt><dd>[고객 확인 필요]</dd></div>
+          </dl>
+          <p class="placeholder">지도 링크 자리: 실제 사이트에서는 네이버 지도·카카오맵 장소 링크가 들어갑니다. [고객 확인 필요]</p>
+        </div>
+        <figure class="map">
+          <svg viewBox="0 0 320 240" role="img" aria-labelledby="mapCap">
+            <rect width="320" height="240" class="map-bg"/>
+            <path d="M0 150H320M110 0V240M230 0V240" class="map-road"/>
+            <rect x="24" y="30" width="66" height="96" class="map-block"/>
+            <rect x="130" y="30" width="80" height="96" class="map-block"/>
+            <rect x="250" y="170" width="54" height="56" class="map-block"/>
+            <rect x="130" y="170" width="80" height="56" class="map-here"/>
+            <text x="57" y="84" class="map-t">초등학교</text>
+            <text x="170" y="84" class="map-t">중학교</text>
+            <text x="170" y="203" class="map-t here">교습소</text>
+            <path d="M57 126V150H150V170" class="map-walk"/>
+          </svg>
+          <figcaption id="mapCap">약도 예시: 샘플초등학교에서 교습소까지 걷는 길 (실제 지도 아님)</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- ⑬ 바닥글: 바로가기 4칸 + 법정 표시 항목(명칭·신고번호·교습과목) + 연락처 -->
+  <footer class="foot">
+    <div class="wrap">
+      <nav class="foot-quick" aria-label="바닥 바로가기">
+        <a href="#classes"><b>학년별 수업</b><span>Classes</span></a>
+        <a href="#fee"><b>교습비</b><span>Tuition</span></a>
+        <a href="#consult"><b>상담 신청 안내</b><span>Consult</span></a>
+        <a href="#visit"><b>오시는 길</b><span>Visit</span></a>
+      </nav>
+      <div class="foot-info">
+        <p class="foot-name">OO수학교습소</p>
+        <p>교습과목: 수학 · 교습소 신고번호: 샘플교육지원청 제0000-00호 (예시)</p>
+        <p>샘플시 샘플구 샘플로 12, 3층 (예시 주소) · 전화번호는 실제 사이트에 표시</p>
+        <p class="foot-sample">이 사이트는 SP컴퍼니 홈페이지 제작 포트폴리오 샘플(가상 업체)입니다. 업체명·주소·교습비·신고번호는 모두 예시값이고 전화번호는 넣지 않았으며, 사진은 Unsplash 무료 사진(예시)입니다. <a href="geo.html">이 샘플에 적용한 GEO 작업 보기</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PC 오른쪽 구역 점 메뉴 (main.js가 data-dot이 붙은 구역으로 만듦) -->
+  <nav class="dots" id="dots" aria-label="구역 바로가기"></nav>
+
+  <!-- 맨 위로 -->
+  <a class="to-top" href="#top" aria-label="맨 위로"></a>
+
+  <!-- 휴대폰 아래 고정 바 (개인정보는 받지 않음) -->
+  <nav class="dock" aria-label="빠른 이동">
+    <a href="#fee">교습비 보기</a>
+    <a href="#consult" class="dock-main">상담 신청 방법</a>
+  </nav>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
