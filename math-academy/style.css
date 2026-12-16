@@ -303,6 +303,7 @@ h2 { font-size: clamp(20px, 3.2vw, 26px); font-weight: 700; }
 @media (max-width: 719px) {
   .fee thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .fee, .fee tbody, .fee tr, .fee th, .fee td { display: block; width: 100%; }
+  .fee caption { display: block; width: 100%; }
   .fee tr { border-top: 3px solid var(--navy); margin-bottom: 14px; background: #fff; }
   .fee th[scope="row"] { background: var(--navy); color: #fff; padding: 10px 14px; border: 0; }
   .fee td { display: grid; grid-template-columns: 84px 1fr; gap: 10px; padding: 10px 14px; }
