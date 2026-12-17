@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>동네 가게 홈페이지 샘플 모음 (포트폴리오 샘플)</title>
+<meta name="description" content="카페·수학교습소·미용실·한식당, 업종별 동네 가게 홈페이지 샘플 4개입니다. 모두 포트폴리오용 가상 업체입니다.">
+<style>
+  :root { --ink:#1f2328; --sub:#5b6168; --line:#e3e1dc; --paper:#faf8f4; --card:#fff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; color:var(--ink); background:var(--paper); line-height:1.6; word-break:keep-all; }
+  .notice { background:var(--ink); color:#fff; text-align:center; font-size:14px; padding:8px 16px; }
+  main { max-width:960px; margin:0 auto; padding:48px 20px 64px; }
+  h1 { font-size:clamp(26px, 5vw, 38px); line-height:1.3; margin:0 0 12px; }
+  .lead { color:var(--sub); margin:0 0 36px; font-size:17px; }
+  .grid { display:grid; grid-template-columns:1fr; gap:18px; list-style:none; padding:0; margin:0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; }
+  .card .band { height:10px; }
+  .card .body { padding:22px 22px 24px; display:flex; flex-direction:column; gap:8px; flex:1; }
+  .tag { font-size:13px; color:var(--sub); font-weight:600; }
+  .card h2 { font-size:21px; margin:0; }
+  .card p { margin:0; color:var(--sub); font-size:15px; flex:1; }
+  .btn { display:inline-block; margin-top:10px; padding:12px 16px; border-radius:10px; background:var(--ink); color:#fff; text-decoration:none; font-weight:600; text-align:center; }
+  .btn:focus-visible, .sub-link:focus-visible { outline:3px solid #f0a500; outline-offset:2px; }
+  .sub-link { font-size:14px; color:var(--ink); }
+  @media (min-width:640px) { .grid { grid-template-columns:repeat(2, 1fr); } }
+  footer { max-width:960px; margin:0 auto; padding:0 20px 40px; color:var(--sub); font-size:13px; }
+</style>
+</head>
+<body>
+<div class="notice">포트폴리오 샘플입니다. 아래 업체는 모두 가상 업체입니다.</div>
+<main>
+  <h1>동네 가게 홈페이지 샘플 4개</h1>
+  <p class="lead">업종마다 손님이 먼저 궁금해하는 것을 첫 화면에 두었습니다. 휴대폰으로 열어 보시면 실제 손님이 보는 화면과 같습니다.</p>
+  <ul class="grid">
+    <li class="card">
+      <div class="band" style="background:#6b4a32"></div>
+      <div class="body">
+        <span class="tag">카페 · 원두 로스터리</span>
+        <h2>OO로스터리</h2>
+        <p>원두 판매, 매장 메뉴, 커핑 클래스 안내를 한 페이지에 정리했습니다.</p>
+        <a class="btn" href="roastery/" aria-label="OO로스터리 샘플 보기">샘플 보기</a>
+      </div>
+    </li>
+    <li class="card">
+      <div class="band" style="background:#2f5d8a"></div>
+      <div class="body">
+        <span class="tag">학원 · 수학교습소</span>
+        <h2>OO수학교습소</h2>
+        <p>수업 방식, 교습비, 상담 방법, 학부모가 자주 묻는 질문을 담았습니다.</p>
+        <a class="btn" href="math-academy/" aria-label="OO수학교습소 샘플 보기">샘플 보기</a>
+        <a class="sub-link" href="math-academy/geo.html">AI 검색이 읽기 좋게 정리한 예시 보기</a>
+      </div>
+    </li>
+    <li class="card">
+      <div class="band" style="background:#222"></div>
+      <div class="body">
+        <span class="tag">미용실</span>
+        <h2>OO헤어</h2>
+        <p>시술 종류와 최종 가격, 예약 전에 알아 둘 점을 보기 쉽게 나눴습니다.</p>
+        <a class="btn" href="hair-salon/" aria-label="OO헤어 샘플 보기">샘플 보기</a>
+      </div>
+    </li>
+    <li class="card">
+      <div class="band" style="background:#8a3b2e"></div>
+      <div class="body">
+        <span class="tag">음식점 · 한식 코스</span>
+        <h2>OO한식</h2>
+        <p>점심·저녁 코스, 예약 방법, 룸 안내를 첫 화면부터 찾기 쉽게 했습니다.</p>
+        <a class="btn" href="korean-dining/" aria-label="OO한식 샘플 보기">샘플 보기</a>
+      </div>
+    </li>
+  </ul>
+</main>
+<footer>포트폴리오 샘플(가상 업체). 업체명·주소·가격은 실제와 관계없습니다.</footer>
+</body>
+</html>
