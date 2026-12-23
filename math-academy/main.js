@@ -7,7 +7,8 @@
 
   /* 0 준비 ------------------------------------------------------------ */
   var root = document.documentElement;
-  root.classList.add('js', 'rv-armed');
+  window.mainReady = true;  // index.html 맨 앞의 안전장치에 알림
+  root.classList.add('js');  // 글을 숨기는 rv-armed는 index.html 맨 앞에서만 붙임(늦게 와도 다시 숨기지 않게)
   // 안전장치: 2.5초 뒤에는 글을 숨기는 표시(rv-armed)를 떼어, 아직 안 나타난 글도 모두 보이게 함 (빈 공간 방지).
   // 이 줄은 맨 앞에 있어서 아래 코드에 오류가 나도 실행됩니다. 이후에는 글이 보이는 채로 살짝 떠오르는 움직임만 남습니다.
   setTimeout(function () { root.classList.remove('rv-armed'); }, 2500);
