@@ -1,7 +1,7 @@
-/* OO수학교습소 v4 (포트폴리오 샘플) - 움직임과 버튼
+/* OO수학교습소 v5 (포트폴리오 샘플) - 움직임과 버튼
    이 파일을 못 불러와도 모든 글은 보입니다. (글을 숨기는 .js 표시를 이 파일이 직접 붙이기 때문)
    목차: 0 준비 1 머리글·전체 메뉴 2 탭(학년별 수업, 알림·관리) 3 성적 변화 학년 버튼
-         4 수업 모습 화살표 5 나타나기 + 숫자 세기 6 첫 화면 한눈에 보기 선 7 점 메뉴·위로 버튼 */
+         4 수업 모습 화살표 5 나타나기 + 숫자 세기 6 첫 화면 한눈에 보기 선 7 점 메뉴·위로 버튼 8 페이지 안 링크 */
 (function () {
   'use strict';
 
@@ -128,7 +128,7 @@
     rvs.forEach(function (el) { io.observe(el); });
   }
 
-  /* 6 첫 화면 한눈에 보기: 초록 선이 세 칸을 차례로 지나감 (글은 그대로) ---- */
+  /* 6 첫 화면 한눈에 보기: 초록 선이 네 칸을 차례로 지나감 (글은 그대로) ---- */
   var facts = $$('.kv-facts li');
   if (facts.length && !reduce) {
     var fi = 0;
@@ -166,6 +166,16 @@
       secs.forEach(function (s) { dio.observe(s); });
     }
   }
+
+  /* 8 페이지 안 링크: 화면만 내려가지 않고 키보드 위치도 그 구역으로 옮김 --- */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    var id = a && a.getAttribute('href').slice(1);
+    var t = id === 'top' ? document.querySelector('.logo') : id && document.getElementById(id);  // #top은 브라우저가 맨 위로 올림
+    if (!t) return;
+    if (id !== 'top' && !t.hasAttribute('tabindex')) t.setAttribute('tabindex', '-1');
+    t.focus({ preventScroll: true });
+  });
 
   onScroll();
 })();
