@@ -167,8 +167,8 @@
       } else {
         // 휴대폰: 첫 화면에서는 위 가운데, 내려가면 오른쪽 위 구석으로 작게 비켜서 글을 가리지 않음
         var k = Math.min(1, state.spin * 2);
-        group.position.set(0.85 * k * (1 - state.morph), 0.8 + 0.95 * k - state.morph * 1.0, 0);
-        group.scale.setScalar((0.78 - 0.4 * k) * (1 + state.morph * 1.3));
+        group.position.set(0.85 * k * (1 - state.morph), 1.0 + 0.75 * k - state.morph * 1.0, 0);
+        group.scale.setScalar((0.56 - 0.18 * k) * (1 + state.morph * 1.3));
       }
     }
 
@@ -309,7 +309,7 @@
     a.addEventListener('click', function (e) {
       var id = a.getAttribute('href');
       var el = id.length > 1 && document.querySelector(id);
-      if (el && lenis) { e.preventDefault(); lenis.scrollTo(el, { offset: -20 }); }
+      if (el && lenis) { e.preventDefault(); lenis.scrollTo(el, { offset: -(document.querySelector('.top').offsetHeight + 16) }); el.setAttribute('tabindex', '-1'); el.focus({ preventScroll: true }); } // 키보드 위치도 함께 옮김
     });
   });
 

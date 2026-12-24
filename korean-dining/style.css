@@ -73,6 +73,26 @@ ol, ul { padding: 0; list-style: none; }
 .hero-kicker { display: block; font-size: clamp(14px, 1.3vw, 17px); font-weight: 600; letter-spacing: .04em; margin-bottom: 18px; }
 .hero-big { display: block; font-size: clamp(48px, 9vw, 132px); font-weight: 800; line-height: 1.04; letter-spacing: -.045em; }
 
+/* 첫 화면 가격·예약 줄: 사진이 밝아도 읽히게 바탕을 채움 */
+.hero-quick { position: relative; z-index: 2; width: 100%; max-width: calc(var(--wrap) + var(--gutter) * 2); margin: 0 auto; padding: 0 var(--gutter) 36px; }
+.hq-box { display: inline-grid; grid-template-columns: auto auto; align-items: center; gap: 4px 40px; padding: 16px 16px 14px 24px; background: var(--paper); color: var(--ink); }
+.hq-price { display: flex; gap: 32px; }
+.hq-price dt { font-size: 14px; line-height: 1.4; color: var(--ink-2); }
+.hq-price dd { font-size: 22px; line-height: 1.35; font-weight: 700; letter-spacing: -.02em; white-space: nowrap; }
+.hq-cta { grid-row: span 2; display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; background: var(--point); color: var(--paper); font-size: 16px; font-weight: 700; text-decoration: none; white-space: nowrap; transition: background-color .2s; }
+.hq-cta:hover { background: var(--ink); }
+.hq-cta:active { transform: scale(.97); }
+.hq-note { font-size: 13px; line-height: 1.5; color: var(--ink-2); }
+@media (max-width: 720px) {
+  .hero-inner { padding-bottom: 24px; }
+  .hero-quick { padding-bottom: 24px; }
+  .hq-box { display: grid; grid-template-columns: 1fr; gap: 10px; padding: 16px; }
+  .hq-price { gap: 12px; }
+  .hq-price div { flex: 1; }
+  .hq-price dd { font-size: 20px; }
+  .hq-cta { grid-row: auto; order: 3; min-height: 48px; }
+}
+
 /* 첫 화면 아래 띠: 4칸 바로가기 + 진행 막대 */
 .hero-strip { position: relative; z-index: 2; width: 100%; max-width: calc(var(--wrap) + var(--gutter) * 2); margin: 0 auto; padding: 0 var(--gutter) 28px; display: flex; align-items: flex-end; gap: 24px; }
 .hs-list { flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 20px; }
